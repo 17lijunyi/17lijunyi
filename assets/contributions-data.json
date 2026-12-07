@@ -1,15 +1,10 @@
 {
   "owner": "17lijunyi",
-  "start_date": "2026-09-07",
-  "end_date": "2026-12-07",
+  "start_date": "2026-09-08",
+  "end_date": "2026-12-08",
   "total": 661,
   "source": "GitHub GraphQL contributionCalendar",
   "days": [
-    {
-      "date": "2026-09-07",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2026-09-08",
       "count": 5,
@@ -464,6 +459,11 @@
       "date": "2026-12-07",
       "count": 18,
       "level": 3
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "level": 0
     }
   ]
 }
