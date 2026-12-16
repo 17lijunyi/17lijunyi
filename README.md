@@ -2,7 +2,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <a href="https://17lijunyi.github.io/"><img width="1000" src="https://raw.githubusercontent.com/17lijunyi/17lijunyi/main/assets/portfolio-launch.svg?v=9985090c5ac4" alt="个人网站启动终端与贡献记录：2026-09-15 至 2026-12-15，共 734 次贡献"></a>
+  <a href="https://17lijunyi.github.io/"><img width="1000" src="https://raw.githubusercontent.com/17lijunyi/17lijunyi/main/assets/portfolio-launch.svg?v=5fea9764a4ad" alt="个人网站启动终端与贡献记录：2026-09-16 至 2026-12-16，共 741 次贡献"></a>
 </p>
 <!-- CONTRIBUTIONS:END -->
 
